@@ -1,4 +1,4 @@
-The Hells contain 9 distinct habitats with specific life (or death...) conditions.
+The Hells contain 9 distinct habitats with its own flaura and living conditions. Each circle is called by its concentric position to the center of hell. The temperature is increasingly high in the hell's circles closer to the center, with an odd exception of the 9th circle, being an ice desert.
 
 
 # Limbo town	
