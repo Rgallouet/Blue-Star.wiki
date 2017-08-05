@@ -1,3 +1,6 @@
+The Hells contain 9 distinct habitats with specific life (or death...) conditions.
+
+
 # Limbo town	
 Limbo town is the capital of the first hell circle. Filled with brilliant minds, pacifists and scholars of chaos, the cosmopolite Limbo town is considered as the cultural and knowledge center of hell. <br><br>Situated in the most distant circle, it benefits from a low gravity, cold climate and a dim vegetal life. <br><br>The Senate, an immaculate, transparent pentagram-shaped building, made of polished diamond towers, is its decision making organ. Open to all, the Senate often heed the advice of its unofficial triumvirate : Yrsif, Oug and Sutin, with no affiliation to any great demon houses. <br><br>Population: Limbo dwellers prefer cooperation and studying the non-physical perks of their existence.
 
