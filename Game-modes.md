@@ -17,6 +17,6 @@ The human land is there for the taking, but is filled with these scheming creatu
 
 # Fighting in tactical combat
 
-Tactical combat takes place on a grid representation of the land. Your demonic hero and up to 9 demons can join the fight. You will have to position strategically your demons and destroy your enemy on a turn-based approach, leveraging close and ranged combat. 
+Tactical combat takes place on a grid representation of the land. Your demonic hero and up to 9 demons can join the fight. You will have to position strategically your demons and destroy your enemy on a turn-based approach, leveraging close and ranged combat. Beware of [deaths]
 
 
