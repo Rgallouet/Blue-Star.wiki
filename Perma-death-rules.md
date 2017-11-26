@@ -6,11 +6,17 @@ If you do not flee, win or revive the demon during this full turn, the demon wil
 Beware, when fighting on enemy ground: a dead demon means a dead demon. This means that you will no longer be able to play him. 
 
 If you win the battle in the end, you can at least retrieve its equipment.
-Your demon hero is not an exception to the rule, and upon his death, his story will be over. 
+
+
+# Hero death
+Your demon hero is not an exception to the rule, and upon his death, his story will be over.
+
+If you lose the fight after (all demons wiped), then your lair will be reclaimed by humans.
+
+Once your demon hero dies, his heir from the demon realm can take over his claim to the human world, or starts anew if there is no longer something to be claimed. 
 
 # Legacy
-Your demon hero can die like any other demon. if you lose the fight after (all demons wiped), then your lair will be reclaimed by humans.
-In any case, if your demon hero dies, you can send his heir from the demon realm to the human world. His heir will benefit from the progress made by your demon hero, and will inherit the lair if you managed the win the last fight.
+The heir can benefit from the lord's experience
 
 
  
