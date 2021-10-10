@@ -3,10 +3,9 @@
 Upon receiving a fatal wound, a demon will agonize for a full turn (each character has the possibility to play at least once).
 
 If you do not flee, win or revive the demon during this full turn, the demon will be dead. 
+If you win the battle after a demon died, then you can at least retrieve its equipment.
+
 Beware, when fighting on enemy ground: a dead demon means a dead demon. This means that you will no longer be able to play him. 
-
-If you win the battle in the end, you can at least retrieve its equipment.
-
 
 # Hero death
 
@@ -18,11 +17,12 @@ Once your demon hero dies, his heir from the demon realm can take over his claim
 
 # Legacy
 
-Upon the first death, the heir can benefit from the 'custom' option for the creation of the character.
+Upon the first death, the heir can benefit from the 'Guided' option for the creation of the character.
+If the heir dies, then the second heir will benefit from the 'Custom' option for the creation of character.
 
-In addition, the heir can benefit from the lord's experience:
-- any passive skill acquired from the previous hero can be passed down to the heir without any of its requirements.
-- the acquired experience of the hero can be used to purchase advanced choices of in the character creation.
+In addition, each heir can benefit from the previous lord's experience:
+- any passive skill acquired from the previous hero can be passed down to the heir without any of its requirements. 
+- the acquired experience of the hero can be used to purchase advanced choices for the character creation.
 
 
 
