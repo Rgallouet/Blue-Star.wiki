@@ -1,1 +1,1 @@
-Welcome to the Blue-Star wiki!
+Welcome to the wiki!
