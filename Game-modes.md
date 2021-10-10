@@ -33,7 +33,8 @@ Melee combat involves your demonic hero and his two closest demons. Range no lon
 
 # Defending the lair 
 
-From time to time, human expeditions will stumble onto your lair and attack it. Defend it or loose it. 
+From time to time, human expeditions will stumble onto your lair and attack it. 
+This will take the form of a large tactical fight within your dungeon. Defend it or loose it. 
 If you decide to flee, all demons alive will come with you on the next lair.
 
 
