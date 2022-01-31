@@ -1,10 +1,19 @@
 # Starting a new game
-## Plan 001.a
-The background screen remains after clicking new game, and interface fades.
-The logo fades in and fades out with music changing to starting theme
-A small far-away meteorite-like object with a trail of smoke appears right side of the screen and crosses the sky (going to crash, but slowly)
+
+## Plan 001.a EXT.JOUR.FARAWAY PANORAMA - spaceship crashing
+**Background:** Starting screen. 
+**Character:** None
+**Action:**
+After clicking new game, user interface fades out but moving background remains.
+The game logo fades in and fades out while starting screen music theme slowly fades out.
+A small far-away meteorite-like object with a trail of smoke appears right side of the screen and crosses the sky (going to crash, but very slowly)
 Background noise of alarms, machinery at work and explosions slowly fades in
-Silhem:"Hey friend... Today... is not really my best day... so I'll keep it short for the introduction."
-Silhem:"What you see right there... well that's me, "
+Silhem:"Hey mate... So... You probably did not choose the best time to come aboard our story..."
+Silhem:"What you see right there... well, that's us... about to meet our end in the most gruesome way. The mashed potato way."
 
-
+## Plan 001.b INT.JOUR.COMMAND ROOM - Intro the character
+**Background:** Command room
+**Character:** Ethan the thief, "Panic face" version
+**Action:**
+Background noise of alarms/machinery intensifies
+Silhem:"What a shame... about to crash, I really liked my face..."
